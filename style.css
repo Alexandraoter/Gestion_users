@@ -1,0 +1,33 @@
+:root {
+    --primary: #0a7c5c;
+    --primary-dark: #065c44;
+    --bg: #f0f4f2;
+    --sidebar-bg: #0d2b22;
+    --white: #ffffff;
+    --text: #1a2e26;
+}
+
+body { font-family: 'DM Sans', sans-serif; margin: 0; background: var(--bg); color: var(--text); }
+
+#login-screen {
+    height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #0d2b22 0%, #0a7c5c 100%);
+}
+
+.login-box { background: white; padding: 40px; border-radius: 15px; width: 350px; text-align: center; }
+.login-box input { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; }
+
+.btn-login { 
+    width: 100%; padding: 12px; background: var(--primary); 
+    color: white; border: none; border-radius: 5px; cursor: pointer; 
+}
+
+.layout { display: flex; height: 100vh; }
+.sidebar { width: 240px; background: var(--sidebar-bg); color: white; display: flex; flex-direction: column; }
+.main { flex: 1; display: flex; flex-direction: column; }
+.topbar { background: white; padding: 15px 30px; border-bottom: 1px solid #ddd; }
+.nav-item { 
+    width: 100%; padding: 15px; background: none; border: none; 
+    color: rgba(255,255,255,0.7); text-align: left; cursor: pointer; 
+}
+.nav-item.active { background: var(--primary); color: white; }

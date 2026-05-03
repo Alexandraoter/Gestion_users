@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultorio Médico - Sistema de Gestión</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="login-screen">
+    <div class="login-box">
+        <div class="login-logo">
+            <div class="cross"><svg viewBox="0 0 24 24"><path d="M19 11h-6V5h-2v6H5v2h6v6h2v-6h6z"/></svg></div>
+            <h1>Consultorio Médico</h1>
+            <p>Sistema de Gestión Clínica</p>
+        </div>
+        <label>Correo electrónico</label>
+        <input type="email" id="login-email" value="admin@clinica.com">
+        <label>Contraseña</label>
+        <input type="password" id="login-pass" value="admin123">
+        <button class="btn-login" onclick="doLogin()">Iniciar Sesión</button>
+        <div id="login-error" class="login-error" style="display:none; color:red;">Credenciales incorrectas.</div>
+    </div>
+</div>
+
+<!-- APP PRINCIPAL -->
+<div id="app" style="display:none;">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="sidebar-brand"><span>MedClinic</span></div>
+            <nav id="sidebar-nav">
+                <button class="nav-item active" onclick="navTo('dashboard')">Dashboard</button>
+                <button class="nav-item" onclick="navTo('pacientes')">Pacientes</button>
+                <button class="nav-item" onclick="navTo('citas')">Citas</button>
+            </nav>
+            <div class="sidebar-footer">
+                <button class="btn-logout" onclick="doLogout()">Cerrar sesión</button>
+            </div>
+        </aside>
+        <main class="main">
+            <div class="topbar"><h2 id="page-title">Dashboard</h2></div>
+            <div class="content">
+                <div id="page-dashboard" class="page active">
+                    <h3>Bienvenido al Panel de Control</h3>
+                    <p>Usa el menú lateral para gestionar la clínica.</p>
+                </div>
+                <!-- Aquí se cargarían dinámicamente las demás páginas -->
+            </div>
+        </main>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
